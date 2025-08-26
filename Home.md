@@ -1,1 +1,3 @@
-Welcome to the GRUPO22-2025-PROYINF wiki!
+# Wiki Grupo 22
+
+Los elementos trabajados son los siguientes:
