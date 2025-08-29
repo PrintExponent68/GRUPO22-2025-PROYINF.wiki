@@ -6,10 +6,7 @@
 * Canales de Notificación (SMS, email, WhatsApp): Informan sobre vencimientos, pagos y estado del préstamo.
 
                          +-------------------+
-                         |       Cliente     |
-                         | Simulación,       |
-                         | Solicitud, Firma, |
-                         | Pago de cuotas    |
+                         |      Cliente      |
                          +-------------------+
                          ^        |
              Envía/Cobra |        | Envía solicitudes, datos y pagos
