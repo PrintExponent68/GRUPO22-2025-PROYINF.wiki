@@ -5,21 +5,4 @@
 * Autenticación (Biometría / Clave Única): Verifica identidad del cliente y valida la firma electrónica.
 * Canales de Notificación (SMS, email, WhatsApp): Informan sobre vencimientos, pagos y estado del préstamo.
 
-                         +-------------------+
-                         |      Cliente      |
-                         +-------------------+
-                         ^        |
-             Envía/Cobra |        | Envía solicitudes, datos y pagos
-             el préstamo |        v
-            +---------------------+---------------------+
-            |  Sistema de Préstamos Digital (Central)   |<-------------------------                        
-            +---------------------+---------------------+                          |
-               ^             ^                     ^                               |
-               | Consulta    | Verifica            | Envía                         | Realiza y registra los pagos
-               | riesgo      | firma               | alertas                       |
-               |             |                     |                               |
-      +----------------+   +------------------+   +-----------------------+  +-----------+
-      |Burós de crédito|   | Autenticación    |   |Canales de Notificación|  | Banco     |
-      | Equifax/DICOM  |   | Biométrica/Clave |   | Email, SMS, WhatsApp  |  |           |
-      +----------------+   | Única            |   +-----------------------+  +-----------+
-                           +------------------+ 
+<img width="1393" height="683" alt="diagrama_contexto_prestamo" src="https://github.com/user-attachments/assets/322416cf-00df-4eaa-8e2a-679d605dd60a" />
