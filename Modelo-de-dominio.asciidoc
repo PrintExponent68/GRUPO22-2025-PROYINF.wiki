@@ -1,1 +1,2 @@
-image::url[alt]
+![modelo_dominio_prestamo](https://github.com/user-attachments/assets/56c00b4c-d837-4f3c-8625-227acc1f00b3)
+
