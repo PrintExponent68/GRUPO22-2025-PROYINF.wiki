@@ -1,1 +1,1 @@
-<img width="1569" height="695" alt="modelo_dominio_prestamo" src="https://github.com/user-attachments/assets/1ecb1c10-0452-4b03-8f96-62e0ce4cb2cb" />
+image::url[alt]
