@@ -17,3 +17,8 @@ H4:
 H5:
 
 <img width="3578" height="1546" alt="Untitled diagram-2025-11-07-235242" src="https://github.com/user-attachments/assets/44d68933-b82d-4a55-9f1e-f6a092f37cc4" />
+
+H6:
+
+<img width="3836" height="2136" alt="Untitled diagram-2025-11-23-010640" src="https://github.com/user-attachments/assets/79325f31-7c01-4357-bfd5-f09de75eff2c" />
+
